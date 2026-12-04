@@ -80,9 +80,6 @@ async function deletar2(codInstrutor) {
 }
 
 export default {
-    buscarTodos, buscarPorNome,
-    buscarPorId, inserir,
-    atualizar, deletar,
     buscartodos2, buscarPorNome2,
     buscarPorId2, inserir2,
     atualizar2, deletar2

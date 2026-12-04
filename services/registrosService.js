@@ -150,5 +150,4 @@ async function excluir2(codInstrutor) {
     }
 }
 
-export default { listar, listarPorId, cadastrar, alterar, excluir,
-     listar2, listarPorId2, cadastrar2, alterar2, excluir2 }
+export default { listar2, listarPorId2, cadastrar2, alterar2, excluir2 }
