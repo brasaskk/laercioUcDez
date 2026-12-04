@@ -1,6 +1,6 @@
 import { json } from 'express';
 import service from '../services/registrosService.js'
-
+/*
 async function listar(req, res) {
     try {
         const { atividade } = req.query
@@ -102,7 +102,7 @@ async function excluir(req, res) {
 
 
     
-
+*/
 //codLaércio↑
 
 //codBryan↓

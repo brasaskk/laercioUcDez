@@ -1,5 +1,5 @@
 import repository from '../repository/registrosRepository.js'
-
+/*
 async function listar(atividade) {
     if (atividade) {
         const linhas = await repository.buscarPorNome(atividade)
@@ -72,7 +72,7 @@ async function excluir(codReg) {
 }
 
 
-
+*/
 //codLaércio↑
 
 //codBryan↓

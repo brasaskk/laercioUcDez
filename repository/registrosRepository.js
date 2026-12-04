@@ -1,6 +1,6 @@
 import conexao from '../config/db.js'
 
-async function buscarTodos() {
+/*async function buscarTodos() {
     const [linhas] = await conexao.query('select * from tbregistrosdiarios')
     return linhas
 }
@@ -37,7 +37,7 @@ async function deletar(codReg) {
     const [resultado] = await conexao.query(sql, [codReg])
     return resultado.affectedRows > 0
 
-}
+}*/
 
 //codLaércio↑
 
